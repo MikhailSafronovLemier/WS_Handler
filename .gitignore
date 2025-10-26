@@ -1,0 +1,69 @@
+# --- Игнорировать всё ---
+/*
+
+# --- Разрешить только код и сборочные конфиги ---
+!.gitignore
+!README*
+!LICENSE*
+!CMakeLists.txt
+!CMakePresets.json
+
+!include/
+!src/
+!*.sh
+
+# Если есть каталоги cmake с модулями:
+!cmake/
+!**/CMakeLists.txt
+!**/*.cmake
+
+# Явно разрешим твои скрипты
+!start_server.sh
+!CrossCmpile.sh
+!build_static.sh
+!sync_code_only.sh
+!sync_to_git.sh
+
+# --- Жёсткие исключения известных тяжёлых мест ---
+.toolchains/
+third_party/
+build/
+build-arm/
+build_static/
+cmake-build-*/
+archiveWS/
+archiveWS.zip
+websocket_server_static/
+mainBackup
+
+# Пакеты/архивы/бинарники
+*.deb
+*.zip
+*.tar
+*.tar.*
+*.gz
+*.7z
+*.bz2
+*.xz
+*.iso
+*.o
+*.so
+*.a
+*.exe
+*.out
+*.log
+
+# CMake/генерация
+CMakeFiles/
+CMakeCache.txt
+Makefile
+compile_commands.json
+*.ninja
+.ninja_deps
+.ninja_log
+
+# IDE/OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
